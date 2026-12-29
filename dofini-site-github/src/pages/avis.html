@@ -1,0 +1,83 @@
+<section class="page-entete">
+  <div class="conteneur">
+    <nav class="fil-ariane" aria-label="Fil d'ariane"><a href="/">Accueil</a> › Avis</nav>
+    <h1>Votre avis</h1>
+    <p>Dites-nous comment s'est passée votre prestation. Votre retour est publié uniquement avec votre accord.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="conteneur">
+    <div class="disposition">
+      <div>
+        <div class="note-moyenne" id="note-moyenne" hidden>
+          <span class="note" id="note-valeur">5,0</span>
+          <span class="etoiles" id="note-etoiles" aria-hidden="true">★★★★★</span>
+          <span class="compte" id="note-compte"></span>
+        </div>
+
+        <div class="avis-liste" id="liste-avis" hidden></div>
+        <div class="avis-vide" id="avis-vide">
+          <strong>Aucun avis publié pour le moment</strong>
+          <p>Vous avez travaillé avec DOFINI Productions ? Votre retour aide nos futurs clients.<br>Utilisez le formulaire ci-dessous : il s'ouvre dans WhatsApp.</p>
+        </div>
+
+        <div class="panneau mt-4">
+          <h2>Laisser un avis</h2>
+          <p class="muted">Le formulaire s'ouvre dans WhatsApp. Nous publions votre avis après votre accord — jamais automatiquement.</p>
+
+          <form class="formulaire" id="form-avis" style="grid-template-columns:1fr;max-width:none">
+            <label for="a-nom">Nom ou initiales *
+              <input id="a-nom" name="nom" type="text" required placeholder="Ex. Awa K.">
+            </label>
+            <label for="a-prestation">Prestation *
+              <select id="a-prestation" name="prestation" required>
+                <option value="">Choisir…</option>
+                <option value="Mariage">Mariage</option>
+                <option value="Baptême">Baptême</option>
+                <option value="Soutenance">Soutenance</option>
+                <option value="Design graphique">Design graphique</option>
+                <option value="Sérigraphie">Sérigraphie</option>
+                <option value="Formation">Formation</option>
+                <option value="Autre">Autre</option>
+              </select>
+            </label>
+            <div>
+              <span style="font-weight:600;font-size:.9rem">Votre note *</span>
+              <div class="etoiles-saisie mt-1">
+                <input type="radio" id="note5" name="note" value="5" checked><label for="note5" aria-label="5 étoiles">★</label>
+                <input type="radio" id="note4" name="note" value="4"><label for="note4" aria-label="4 étoiles">★</label>
+                <input type="radio" id="note3" name="note" value="3"><label for="note3" aria-label="3 étoiles">★</label>
+                <input type="radio" id="note2" name="note" value="2"><label for="note2" aria-label="2 étoiles">★</label>
+                <input type="radio" id="note1" name="note" value="1"><label for="note1" aria-label="1 étoile">★</label>
+              </div>
+            </div>
+            <label for="a-message">Votre avis *
+              <textarea id="a-message" name="message" rows="4" required placeholder="Décrivez votre expérience…"></textarea>
+            </label>
+            <label class="case">
+              <input type="checkbox" name="accord" required>
+              <span>J'accepte que mon avis (et mon nom ou mes initiales) soit publié sur le site.</span>
+            </label>
+            <div class="actions">
+              <button class="btn btn-wa" type="submit">Envoyer mon avis sur WhatsApp</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <aside class="bloc-lateral">
+        <div class="panneau reveal">
+          <h3>Pourquoi votre avis compte</h3>
+          <p>Il aide les futurs clients à choisir en confiance. Les avis sont recueillis via WhatsApp et vérifiés avant publication.</p>
+        </div>
+        <div class="panneau reveal">
+          <h3>Vous préférez un devis ?</h3>
+          <p>Réservez directement ou écrivez-nous.</p>
+          <a class="btn btn-primaire" href="/reservation/">Réserver</a>
+          <a class="btn btn-secondaire" href="/tarifs/">Voir les tarifs</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>

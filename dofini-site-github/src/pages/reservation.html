@@ -1,0 +1,77 @@
+<section class="page-entete">
+  <div class="conteneur">
+    <nav class="fil-ariane" aria-label="Fil d'ariane"><a href="/">Accueil</a> › Réservation</nav>
+    <h1>Réservation</h1>
+    <p>Envoyez votre demande. Nous vous contactons pour confirmer la date.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="conteneur">
+    <div class="disposition">
+      <div>
+        <form class="formulaire" id="reservation" name="reservation" method="post" action="/merci/" data-netlify="true" data-netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="reservation">
+          <p class="piege"><label>Ne pas remplir <input type="text" name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+
+          <label for="nom">Nom et prénom *
+            <input id="nom" name="nom" type="text" required autocomplete="name">
+          </label>
+          <label for="telephone">Téléphone / WhatsApp *
+            <input id="telephone" name="telephone" type="tel" required pattern="[+0-9 ()]{8,20}" title="8 chiffres au minimum" autocomplete="tel">
+          </label>
+          <label for="email">E-mail
+            <input id="email" name="email" type="email" autocomplete="email">
+          </label>
+          <label for="evenement">Événement *
+            <select id="evenement" name="evenement" required>
+              <option value="">Choisir…</option>
+              <option value="mariage">Mariage</option>
+              <option value="bapteme">Baptême</option>
+              <option value="soutenance">Soutenance</option>
+              <option value="autre">Autre prestation</option>
+            </select>
+          </label>
+          <label for="formule">Formule
+            <select id="formule" name="formule">
+              <option value="À discuter">À discuter</option>
+            </select>
+          </label>
+          <label for="date">Date de l'événement *
+            <input id="date" name="date" type="date" required>
+          </label>
+          <label class="large" for="lieu">Lieu *
+            <input id="lieu" name="lieu" type="text" required autocomplete="street-address">
+          </label>
+          <label class="large" for="message">Précisions
+            <textarea id="message" name="message" rows="4" placeholder="Décrivez votre projet, le nombre d'invités, vos attentes…"></textarea>
+          </label>
+          <label class="large case">
+            <input type="checkbox" name="accord" required>
+            <span>J'accepte que DOFINI Productions utilise ces informations pour traiter ma demande.</span>
+          </label>
+          <p class="petit">Lisez notre <a href="/confidentialite/">politique de confidentialité</a>.</p>
+
+          <div class="actions">
+            <button class="btn btn-primaire" type="submit">Envoyer ma demande</button>
+            <button class="btn btn-wa" type="button" id="par-wa">Envoyer par WhatsApp</button>
+          </div>
+          <p class="petit">La réservation est ferme après notre confirmation. Mariage : réservation de 50 000 FCFA.</p>
+        </form>
+      </div>
+
+      <aside class="bloc-lateral">
+        <div class="panneau reveal">
+          <h3>Contact direct</h3>
+          <p>Vous préférez en parler ?</p>
+          <a class="btn btn-wa" href="https://wa.me/22678600550?text=Bonjour%20DOFINI%20Productions%2C%20je%20souhaite%20discuter%20d%27un%20projet." target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn btn-secondaire" href="tel:+22678600550">+226 78 60 05 50</a>
+        </div>
+        <div class="panneau reveal">
+          <h3>Ce qui se passe ensuite</h3>
+          <p>1. Vous envoyez la demande.<br>2. Nous vous contactons pour confirmer la date et les détails.<br>3. Nous établissons la confirmation finale.</p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
