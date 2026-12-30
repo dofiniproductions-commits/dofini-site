@@ -1,0 +1,9 @@
+# Anciennes URLs (.html) -> nouvelles URLs propres
+/index.html         /                     301
+/services.html      /services/            301
+/tarifs.html        /tarifs/              301
+/realisations.html  /realisations/        301
+/reservation.html   /reservation/         301
+/avis.html          /avis/                301
+/confidentialite.html /confidentialite/   301
+/merci.html         /merci/               301
